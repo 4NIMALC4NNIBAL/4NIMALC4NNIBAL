@@ -13,7 +13,7 @@ $\color{#C2C2C2}{\textsf{or lurking around spawn if I'm on the 18 plus one.}}$
   
 $\color{#616161}{\textsf{♰⊱}}$ $\color{#C2C2C2}{\textsf{As I said before, my name's Azra! But feel free to call me however you wish,}}$ 
 $\color{#C2C2C2}{\textsf{I'm completely fine with nicknames. I'm both a student and worker, but I'm always}}$ 
-$\color{#C2C2C2}{\textsf{on pony town on my free time... although I'm almost always offtab. So if you wish to}}$
+$\color{#C2C2C2}{\textsf{on pony town on my free time... although I'm almost always offtab; If you wish to}}$
 $\color{#C2C2C2}{\textsf{interact with me, please whisper, otherwise I won't see your message.}}$ 
 
 $\color{#616161}{\textsf{♰⊱}}$ $\color{#C2C2C2}{\textsf{I will never allow people copying my skins (if it's not a gift, of course), but you can}}$ 
@@ -21,7 +21,7 @@ $\color{#C2C2C2}{\textsf{always ask for inspiration. Also, feel free to sit with
 $\color{#C2C2C2}{\textsf{interact first but I love meeting and/or befreinding new people.}}$ 
 
 $\color{#616161}{\textsf{♰⊱}}$ $\color{#C2C2C2}{\textsf{As for who I follow, I'll be only following friends or at least people I know. Anyone}}$ 
-$\color{#C2C2C2}{\textsf{that starts following me even if they're on my DNI will be blocked, as well as spam}}$
+$\color{#C2C2C2}{\textsf{that starts following that is on my DNI will be blocked, as well as spam}}$
 $\color{#C2C2C2}{\textsf{followers if I don't know who they are.}}$ 
 
 </details>
